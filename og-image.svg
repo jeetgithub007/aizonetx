@@ -1,0 +1,38 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#020617"/>
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="text-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#22d3ee" />
+      <stop offset="50%" style="stop-color:#3b82f6" />
+      <stop offset="100%" style="stop-color:#9333ea" />
+    </linearGradient>
+    <filter id="blur-effect" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="60" />
+    </filter>
+  </defs>
+  
+  <rect width="1200" height="630" fill="url(#bg-grad)"/>
+  
+  <!-- Abstract Background Glow -->
+  <circle cx="1000" cy="100" r="300" fill="#4f46e5" fill-opacity="0.1" filter="url(#blur-effect)"/>
+  <circle cx="200" cy="500" r="300" fill="#06b6d4" fill-opacity="0.1" filter="url(#blur-effect)"/>
+
+  <!-- Logo Icon -->
+  <g transform="translate(540, 150) scale(4)">
+    <path d="M16 6L8.5 24.29L9.21 25L16 22L22.79 25L23.5 24.29L16 6Z" fill="url(#text-grad)" />
+  </g>
+
+  <!-- Title -->
+  <text x="600" y="420" text-anchor="middle" font-family="Inter, sans-serif" font-weight="900" font-size="80" fill="url(#text-grad)" style="text-transform: uppercase; letter-spacing: -0.05em;">AIZONET</text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="480" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" font-size="24" fill="#94a3b8" style="text-transform: uppercase; letter-spacing: 0.4em;">The Premier AI Tools Directory</text>
+
+  <!-- Footer Info -->
+  <rect x="500" y="540" width="200" height="2" fill="#1e293b"/>
+  <text x="600" y="580" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="16" fill="#475569" style="text-transform: uppercase; letter-spacing: 0.2em;">Verified Intelligence Ecosystem • 2025</text>
+</svg>
